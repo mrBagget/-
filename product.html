@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLINOJEW — sea solt</title>
+
+    <!-- Poppins для логотипа -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="topbar">
+    <div class="topbar__inner">
+        <a href="index.html" class="topbar__logo">
+            <img src="images/logo.png" alt="SOLINOJEW логотип" class="topbar__logo-img">
+            <span class="topbar__logo-text">SOLINOJEW</span>
+        </a>
+
+        <div class="topbar__controls">
+            <a href="catalog.html" class="topbar__catalog">Каталог</a>
+
+            <a href="cart.html" class="topbar__icon" aria-label="Корзина">
+                <img src="images/icon-cart.png" alt="" class="topbar__icon-img">
+            </a>
+
+            <button class="topbar__icon topbar__icon--burger" aria-label="Меню">
+                <img src="images/icon-burger.png" alt="" class="topbar__icon-img">
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- СТРАНИЦА ТОВАРА -->
+<!-- СТРАНИЦА ТОВАРА -->
+<main class="product">
+    <div class="product__container">
+        <!-- ГАЛЕРЕЯ ФОТО -->
+        <div class="product__gallery">
+            <img src="images/placeholder.jpg" alt="Загрузка..." class="product__image">
+        </div>
+
+        <!-- ИНФОРМАЦИЯ О ТОВАРЕ -->
+        <div class="product__info">
+            <h1 class="product__title">Загрузка...</h1>
+
+            <p class="product__description">
+                Загрузка информации о товаре...
+            </p>
+
+            <div class="product__price">0 ₽</div>
+
+            <!-- ВЫБОР РАЗМЕРА (опционально, можете оставить как есть) -->
+            <div class="product__options">
+                <label class="product__label">Размер кольца:</label>
+                <div class="product__sizes">
+                    <button class="product__size-btn">16</button>
+                    <button class="product__size-btn product__size-btn--active">16.5</button>
+                    <button class="product__size-btn">17</button>
+                    <button class="product__size-btn">17.5</button>
+                    <button class="product__size-btn">18</button>
+                </div>
+            </div>
+
+            <button class="product__add-to-cart">Добавить в корзину</button>
+        </div>
+    </div>
+</main>
+
+
+<!-- ФУТЕР -->
+<footer class="footer">
+    <div class="footer__inner">
+        <a href="https://t.me/your_channel" class="footer__icon" target="_blank" rel="noopener">
+            <img src="images/icon-telegram.png" alt="Telegram" class="footer__icon-img">
+        </a>
+
+        <nav class="footer__nav">
+            <a href="https://t.me/your_channel" class="footer__link" target="_blank">канальчик</a>
+            <a href="about.html" class="footer__link">поля</a>
+            <a href="contacts.html" class="footer__link">соня</a>
+        </nav>
+    </div>
+</footer>
+
+<!-- БУРГЕР-МЕНЮ -->
+<div class="burger-menu" id="burgerMenu">
+    <div class="burger-menu__overlay"></div>
+
+    <div class="burger-menu__panel">
+        <button class="burger-menu__close" aria-label="Закрыть меню">
+            <img src="images/icon-close.png" alt="" class="burger-menu__close-img">
+        </button>
+
+        <nav class="burger-menu__nav">
+            <a href="info.html" class="burger-menu__link">инфо</a>
+            <a href="about.html" class="burger-menu__link">о нас</a>
+            <a href="contacts.html" class="burger-menu__link">контакты</a>
+        </nav>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

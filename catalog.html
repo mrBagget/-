@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLINOJEW — Каталог</title>
+
+    <!-- Poppins для логотипа -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="topbar">
+    <div class="topbar__inner">
+        <a href="index.html" class="topbar__logo">
+            <img src="images/logo.png" alt="SOLINOJEW логотип" class="topbar__logo-img">
+            <span class="topbar__logo-text">SOLINOJEW</span>
+        </a>
+
+        <div class="topbar__controls">
+            <a href="catalog.html" class="topbar__catalog">Каталог</a>
+
+
+            <a href="cart.html" class="topbar__icon" aria-label="Корзина">
+                <img src="images/icon-cart.png" alt="" class="topbar__icon-img">
+            </a>
+
+
+            <button class="topbar__icon topbar__icon--burger" aria-label="Меню">
+                <img src="images/icon-burger.png" alt="" class="topbar__icon-img">
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- ОСНОВНОЙ КОНТЕНТ КАТАЛОГА -->
+<main class="catalog">
+    <!-- СТРОКА ПОИСКА + ФИЛЬТРЫ -->
+    <section class="catalog__search">
+        <form class="search" action="#" method="get">
+            <input
+                    class="search__input"
+                    type="text"
+                    name="q"
+                    placeholder="Поиск..."
+            >
+            <button class="search__button" type="submit" aria-label="Поиск">
+                <img src="images/icon-search.png" alt="" class="search__icon">
+            </button>
+        </form>
+
+        <button class="filters" type="button" aria-label="Фильтры">
+            <img src="images/icon-filters.png" alt="" class="filters__icon">
+        </button>
+    </section>
+
+    <!-- СЕТКА ТОВАРОВ -->
+    <section class="catalog__grid">
+
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer__inner">
+        <a href="https://t.me/solinojew" class="footer__icon" target="_blank" aria-label="Telegram">
+            <img src="images/icon-telegram.png" alt="" class="footer__icon-img">
+        </a>
+
+        <nav class="footer__nav">
+            <a href="https://t.me/solinojew" class="footer__link" target="_blank">канальчик</a>
+            <a href="https://t.me/hokkumber" class="footer__link" target="_blank">поля</a>
+            <a href="https://t.me/smisonn" class="footer__link" target="_blank">соня</a>
+        </nav>
+    </div>
+</footer>
+
+<!-- БУРГЕР-МЕНЮ -->
+<div class="burger-menu" id="burgerMenu">
+    <div class="burger-menu__overlay"></div>
+
+    <div class="burger-menu__panel">
+        <button class="burger-menu__close" aria-label="Закрыть меню">
+            <img src="images/icon-close.png" alt="" class="burger-menu__close-img">
+        </button>
+
+        <nav class="burger-menu__nav">
+            <a href="info.html" class="burger-menu__link">инфо</a>
+            <a href="about.html" class="burger-menu__link">о нас</a>
+            <a href="contacts.html" class="burger-menu__link">контакты</a>
+        </nav>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

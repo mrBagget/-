@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLINOJEW — Главная</title>
+
+    <!-- Poppins для логотипа -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-wrapper">
+    <!-- ШАПКА -->
+    <header class="topbar">
+        <div class="topbar__inner">
+            <a href="#" class="topbar__logo">
+                <img src="images/logo.png" alt="SOLINOJEW логотип" class="topbar__logo-img">
+                <span class="topbar__logo-text">SOLINOJEW</span>
+            </a>
+
+            <div class="topbar__controls">
+                <a href="catalog.html" class="topbar__catalog">Каталог</a>
+
+
+                <a href="cart.html" class="topbar__icon" aria-label="Корзина">
+                    <img src="images/icon-cart.png" alt="" class="topbar__icon-img">
+                </a>
+
+
+                <button class="topbar__icon topbar__icon--burger" aria-label="Меню">
+                    <img src="images/icon-burger.png" alt="" class="topbar__icon-img">
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <!-- КОНТЕНТ ГЛАВНОЙ (пока заглушка) -->
+    <main class="page">
+        <section class="hero">
+            <div class="hero__wrapper">
+                <div class="hero__slides">
+                    <img src="images/hero-1.jpg" alt="Украшения SOLINOJEW 1" class="hero__slide hero__slide--active">
+                    <img src="images/hero-2.jpg" alt="Украшения SOLINOJEW 2" class="hero__slide">
+                    <img src="images/hero-3.jpg" alt="Украшения SOLINOJEW 3" class="hero__slide">
+                </div>
+
+                <!-- стрелки появляются по наведению -->
+                <button class="hero__arrow hero__arrow--prev" aria-label="Предыдущее фото">‹</button>
+                <button class="hero__arrow hero__arrow--next" aria-label="Следующее фото">›</button>
+            </div>
+        </section>
+
+        <section class="text-blocks">
+            <div class="text-blocks__inner">
+                <article class="text-block">
+                    <p>добро пожаловать в мир solino.jew!</p>
+                    <p>мы создаём авторские украшения, которые пробуждают самые тёплые и радостные чувства.</p>
+                    <p class="paragraph-gap">наша страсть — это техника лэмпворк, где у пламени горелки рождаются миниатюрные произведения искусства.</p>
+                    <p>каждое колечко вдохновлено эстетикой японских сладостей: нежные пастельные оттенки, мягкие формы и та самая “вкусная” текстура, которую так и хочется рассматривать.</p>
+                </article>
+
+                <article class="text-block">
+                    <p>почему solino.jew?</p>
+                    <p class="paragraph-gap">· авторская работа: каждое украшение уникально и сделано вручную с любовью.</p>
+                    <p>· японский стиль: утончённость и лаконичность, которые подойдут к любому образу.</p>
+                    <p>· магия стекла: мы играем с цветом и формой, создавая лёгкие и прочные украшения, наполненные светом.</p>
+                    <p>· эмоции в деталях: наши кольца — это не просто аксессуар, а маленький источник радости и нежности для вас.</p>
+                    <p class="paragraph-gap">solino.jew — яркая приправа, которая раскрывает вкус вашего неповторимого образа.</p>
+                    <p class="paragraph-gap">пусть наш акцент станет вашей изюминкой.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+
+</div>
+<footer class="footer">
+    <div class="footer__inner">
+        <a href="https://t.me/solinojew" class="footer__icon" target="_blank" aria-label="Telegram">
+            <img src="images/icon-telegram.png" alt="" class="footer__icon-img">
+        </a>
+
+        <nav class="footer__nav">
+            <a href="https://t.me/solinojew" class="footer__link" target="_blank">канальчик</a>
+            <a href="https://t.me/hokkumber" class="footer__link" target="_blank">поля</a>
+            <a href="https://t.me/smisonn" class="footer__link" target="_blank">соня</a>
+        </nav>
+    </div>
+</footer>
+
+<!-- БУРГЕР-МЕНЮ -->
+<div class="burger-menu" id="burgerMenu">
+    <div class="burger-menu__overlay"></div>
+
+    <div class="burger-menu__panel">
+        <button class="burger-menu__close" aria-label="Закрыть">
+            <img src="images/icon-close.png" alt="" class="burger-menu__close-img">
+        </button>
+
+        <nav class="burger-menu__nav">
+            <a href="info.html" class="burger-menu__link">инфо</a>
+            <a href="about.html" class="burger-menu__link">о нас</a>
+            <a href="contacts.html" class="burger-menu__link">контакты</a>
+        </nav>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
